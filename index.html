@@ -5,179 +5,178 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TERRAIN — India's Property, Infrastructure & Investment Monitor</title>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: #f7f4ee;
-    color: #222;
-    line-height: 1.5;
+  :root{
+    --gold:#b8962e;
+    --ink:#111111;
+    --panel:#1e1e1e;
+    --border:#e5dfd4;
+    --cream:#eee9e0;
   }
-  header.masthead {
-    background: #111111;
-    border-bottom: 4px solid #b8962e;
-    padding: 28px 20px 20px;
-    text-align: center;
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f7f4ee;
+    color:#1a1a1a;
   }
-  header.masthead h1 {
-    font-family: Georgia, 'Times New Roman', serif;
-    text-transform: uppercase;
-    color: #ffffff;
-    font-size: 3rem;
-    letter-spacing: 6px;
+  header.masthead{
+    background:var(--ink);
+    border-bottom:4px solid var(--gold);
+    text-align:center;
+    padding:28px 16px 20px;
   }
-  header.masthead p.tagline {
-    text-transform: uppercase;
-    color: #b8962e;
-    font-size: 0.75rem;
-    letter-spacing: 2px;
-    margin-top: 8px;
+  header.masthead h1{
+    font-family:Georgia, 'Times New Roman', serif;
+    text-transform:uppercase;
+    letter-spacing:6px;
+    color:#ffffff;
+    font-size:2.6rem;
+    margin:0 0 8px;
   }
-  .meta-bar {
-    background: #1e1e1e;
-    color: #ddd;
-    font-size: 0.8rem;
-    padding: 8px 20px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-    text-align: center;
+  header.masthead .tagline{
+    text-transform:uppercase;
+    font-family:Arial, Helvetica, sans-serif;
+    color:var(--gold);
+    font-size:0.72rem;
+    letter-spacing:1.5px;
   }
-  .meta-bar span { color: #b8962e; font-weight: bold; }
-  nav.tabs {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: #ffffff;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    border-bottom: 1px solid #e5dfd4;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  .meta-bar{
+    background:var(--panel);
+    color:#d8d3c8;
+    font-size:0.8rem;
+    padding:8px 16px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:24px;
   }
-  nav.tabs button {
-    background: none;
-    border: none;
-    padding: 14px 18px;
-    font-family: Arial, sans-serif;
-    font-size: 0.85rem;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    cursor: pointer;
-    color: #333;
-    border-bottom: 3px solid transparent;
+  nav.tabs{
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:#ffffff;
+    border-bottom:1px solid var(--border);
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:4px;
+    padding:0 12px;
   }
-  nav.tabs button.active {
-    color: #111;
-    border-bottom: 3px solid #b8962e;
-    font-weight: bold;
+  nav.tabs button{
+    background:none;
+    border:none;
+    padding:14px 16px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:0.85rem;
+    text-transform:uppercase;
+    letter-spacing:0.5px;
+    cursor:pointer;
+    color:#333;
+    border-bottom:3px solid transparent;
   }
-  main {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 24px 20px 60px;
+  nav.tabs button.active{
+    border-bottom:3px solid var(--gold);
+    color:var(--ink);
+    font-weight:bold;
   }
-  .tab-panel { display: none; }
-  .tab-panel.active { display: block; }
-  .panel-heading {
-    font-family: Georgia, serif;
-    font-size: 1.4rem;
-    margin-bottom: 16px;
-    border-bottom: 2px solid #111;
-    padding-bottom: 8px;
+  main{
+    max-width:960px;
+    margin:0 auto;
+    padding:24px 16px 60px;
   }
-  .card {
-    background: #ffffff;
-    border: 1px solid #e5dfd4;
-    border-left: 4px solid #b8962e;
-    padding: 18px 20px;
-    margin-bottom: 16px;
-    transition: box-shadow 0.2s ease;
+  .tab-panel{display:none;}
+  .tab-panel.active{display:block;}
+  .section-title{
+    font-family:Georgia, serif;
+    font-size:1.3rem;
+    margin:0 0 16px;
+    border-bottom:2px solid var(--ink);
+    padding-bottom:6px;
   }
-  .card:hover {
-    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+  .card{
+    background:#ffffff;
+    border:1px solid var(--border);
+    border-left:4px solid var(--gold);
+    padding:16px 18px;
+    margin-bottom:16px;
+    transition:box-shadow 0.2s ease;
   }
-  .card .source-badge {
-    display: inline-block;
-    background: #111111;
-    color: #ffffff;
-    text-transform: uppercase;
-    font-size: 0.65rem;
-    letter-spacing: 1px;
-    padding: 3px 8px;
-    margin-bottom: 10px;
+  .card:hover{
+    box-shadow:0 4px 14px rgba(0,0,0,0.12);
   }
-  .card .date {
-    float: right;
-    font-size: 0.75rem;
-    color: #888;
+  .card .badge{
+    display:inline-block;
+    background:var(--ink);
+    color:#fff;
+    font-size:0.65rem;
+    text-transform:uppercase;
+    letter-spacing:0.5px;
+    padding:3px 8px;
+    margin-bottom:8px;
+    font-family:Arial, Helvetica, sans-serif;
   }
-  .card h3 {
-    font-family: Georgia, serif;
-    font-size: 1.15rem;
-    margin: 6px 0 10px;
-    line-height: 1.3;
+  .card h3{
+    margin:0 0 8px;
+    font-size:1.05rem;
+    font-family:Georgia, serif;
+    line-height:1.35;
   }
-  .card h3 a {
-    color: #111;
-    text-decoration: none;
+  .card h3 a{
+    color:#1a1a1a;
+    text-decoration:none;
   }
-  .card h3 a:hover { text-decoration: underline; }
-  .card p.summary {
-    font-size: 0.92rem;
-    color: #333;
-    margin-bottom: 10px;
+  .card h3 a:hover{
+    text-decoration:underline;
+    color:var(--gold);
   }
-  .card a.read-more {
-    font-size: 0.8rem;
-    color: #b8962e;
-    text-decoration: none;
-    font-weight: bold;
+  .card p.summary{
+    margin:0 0 10px;
+    font-size:0.9rem;
+    line-height:1.5;
+    color:#333;
   }
-  .card a.read-more:hover { text-decoration: underline; }
-  .archive-msg {
-    background: #eee9e0;
-    border-left: 4px solid #b8962e;
-    padding: 24px;
-    font-size: 0.95rem;
-    color: #444;
+  .card .date{
+    font-size:0.75rem;
+    color:#777;
   }
-  .credibility-note {
-    background: #eee9e0;
-    border-left: 4px solid #b8962e;
-    padding: 18px 20px;
-    margin-top: 30px;
-    font-size: 0.82rem;
-    color: #444;
+  .credibility{
+    background:var(--cream);
+    border-left:4px solid var(--gold);
+    padding:14px 18px;
+    font-size:0.82rem;
+    line-height:1.6;
+    margin-top:32px;
   }
-  .credibility-note h4 {
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    font-size: 0.78rem;
-    margin-bottom: 8px;
-    color: #111;
+  .credibility strong{display:block;margin-bottom:6px;font-family:Georgia, serif;font-size:0.95rem;}
+  .refresh-wrap{
+    text-align:center;
+    margin:28px 0 8px;
   }
-  .refresh-wrap {
-    text-align: center;
-    margin: 30px 0 10px;
+  button.refresh{
+    background:var(--ink);
+    color:#fff;
+    border:none;
+    text-transform:uppercase;
+    font-family:Arial, Helvetica, sans-serif;
+    letter-spacing:1px;
+    font-size:0.8rem;
+    padding:12px 26px;
+    cursor:pointer;
   }
-  button.refresh-btn {
-    background: #111111;
-    color: #ffffff;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    font-family: Arial, sans-serif;
-    font-size: 0.8rem;
-    border: none;
-    padding: 12px 28px;
-    cursor: pointer;
+  button.refresh:hover{background:#000;}
+  .archive-msg{
+    background:#fff;
+    border:1px solid var(--border);
+    border-left:4px solid var(--gold);
+    padding:24px;
+    font-size:0.95rem;
+    line-height:1.6;
   }
-  button.refresh-btn:hover { background: #b8962e; color: #111; }
-  footer {
-    text-align: center;
-    font-size: 0.75rem;
-    color: #999;
-    padding: 20px;
+  footer{
+    text-align:center;
+    font-size:0.72rem;
+    color:#888;
+    padding:20px 0 40px;
   }
 </style>
 </head>
@@ -185,234 +184,192 @@
 
 <header class="masthead">
   <h1>Terrain</h1>
-  <p class="tagline">India's Property &bull; Infrastructure &bull; Investment Monitor — Verified Sources Only &bull; No Ads</p>
+  <div class="tagline">India's Property &bull; Infrastructure &bull; Investment Monitor — Verified Sources Only &bull; No Ads</div>
 </header>
 
 <div class="meta-bar">
-  <div>Monday, 27 July 2026</div>
-  <div><span>Last updated: 27 July 2026 — Evening Edition</span></div>
-  <div>20 verified stories</div>
+  <span id="today-date">Thursday, July 30, 2026</span>
+  <span>Last updated: July 30, 2026 — Morning Edition</span>
+  <span id="story-count">18 verified stories</span>
 </div>
 
 <nav class="tabs">
   <button class="tab-btn active" data-tab="realestate">Real Estate &amp; Land</button>
   <button class="tab-btn" data-tab="roads">Roads &amp; Infrastructure</button>
-  <button class="tab-btn" data-tab="policy">Govt Schemes &amp; Policies</button>
+  <button class="tab-btn" data-tab="govt">Govt Schemes &amp; Policies</button>
   <button class="tab-btn" data-tab="sez">Economic Zones &amp; SEZs</button>
   <button class="tab-btn" data-tab="archive">Archive</button>
 </nav>
 
 <main>
 
-  <!-- REAL ESTATE & LAND -->
-  <section id="realestate" class="tab-panel active">
-    <h2 class="panel-heading">Real Estate &amp; Land</h2>
+  <section class="tab-panel active" id="realestate">
+    <h2 class="section-title">Real Estate &amp; Land</h2>
 
     <div class="card">
-      <span class="source-badge">Business Standard</span>
-      <span class="date">21 Jul 2026</span>
-      <h3><a href="https://www.business-standard.com/industry/news/india-s-real-estate-records-deal-activity-worth-2-3-bn-in-q2-gt-bharat-126072100976_1.html" target="_blank" rel="noopener">India's Real Estate Records Deal Activity Worth $2.3 Bn in Q2: GT Bharat</a></h3>
-      <p class="summary">India's real estate sector recorded deal activity worth $2.3 billion in the second quarter of 2026, according to data cited by GT Bharat. The figure adds to a broader run of strong institutional interest in Indian property markets through the first half of the year.</p>
-      <a class="read-more" href="https://www.business-standard.com/industry/news/india-s-real-estate-records-deal-activity-worth-2-3-bn-in-q2-gt-bharat-126072100976_1.html" target="_blank" rel="noopener">Read full story →</a>
+      <span class="badge">Business Standard</span>
+      <h3><a href="https://www.business-standard.com/amp/finance/personal-finance/45-5-mn-sq-ft-leased-43-driven-by-gccs-india-s-office-mkt-hits-new-high-126072700078_1.html?isa=yes" target="_blank" rel="noopener">45.5 mn sq ft leased, 43% driven by GCCs: India's office mkt hits new high</a></h3>
+      <p class="summary">India's office leasing market touched a record 45.5 million sq ft in H1 CY2026, the highest-ever first-half leasing on record. Global Capability Centres (GCCs) drove 43% of total leasing activity during the period.</p>
+      <div class="date">July 27, 2026</div>
     </div>
 
     <div class="card">
-      <span class="source-badge">Business Standard</span>
-      <span class="date">27 Jul 2026</span>
-      <h3><a href="https://www.business-standard.com/finance/personal-finance/45-5-mn-sq-ft-leased-43-driven-by-gccs-india-s-office-mkt-hits-new-high-126072700078_1.html" target="_blank" rel="noopener">45.5 mn sq ft Leased, 43% Driven by GCCs: India's Office Mkt Hits New High</a></h3>
-      <p class="summary">Office leasing in India touched a record 45.5 million sq ft during the first half of calendar 2026, the highest-ever first-half leasing total on record. Global Capability Centres (GCCs) accounted for 43 per cent of total office space absorption during the period.</p>
-      <a class="read-more" href="https://www.business-standard.com/finance/personal-finance/45-5-mn-sq-ft-leased-43-driven-by-gccs-india-s-office-mkt-hits-new-high-126072700078_1.html" target="_blank" rel="noopener">Read full story →</a>
+      <span class="badge">Business Standard</span>
+      <h3><a href="https://www.business-standard.com/industry/news/india-s-real-estate-records-deal-activity-worth-2-3-bn-in-q2-gt-bharat-126072100976_1.html" target="_blank" rel="noopener">India's real estate records deal activity worth $2.3 bn in Q2: GT Bharat</a></h3>
+      <p class="summary">India's real estate sector recorded deal activity worth $2.3 billion in Q2 2026, according to Grant Thornton Bharat. The report points to sustained investor appetite across commercial and residential segments during the quarter.</p>
+      <div class="date">July 21, 2026</div>
     </div>
 
     <div class="card">
-      <span class="source-badge">Business Standard</span>
-      <span class="date">21 Jul 2026</span>
-      <h3><a href="https://www.business-standard.com/finance/personal-finance/domestic-investors-account-for-64-of-india-s-3-5-bn-realty-investments-126072100869_1.html" target="_blank" rel="noopener">Domestic Investors Account for 64% of India's $3.5 Bn Realty Investments</a></h3>
-      <p class="summary">Domestic institutional investors accounted for 64 per cent of India's total real estate investment inflows in the reported period, underscoring a shift toward greater domestic participation in property funding. The data points to broadening confidence among Indian institutions in the sector's near-term outlook.</p>
-      <a class="read-more" href="https://www.business-standard.com/finance/personal-finance/domestic-investors-account-for-64-of-india-s-3-5-bn-realty-investments-126072100869_1.html" target="_blank" rel="noopener">Read full story →</a>
+      <span class="badge">Business Standard</span>
+      <h3><a href="https://www.business-standard.com/finance/personal-finance/domestic-investors-account-for-64-of-india-s-3-5-bn-realty-investments-126072100869_1.html" target="_blank" rel="noopener">Domestic investors account for 64% of India's $3.5 bn realty investments</a></h3>
+      <p class="summary">Domestic institutional investors accounted for 64% of India's $3.5 billion in realty investments in H1 2026. The figures underscore a continuing shift toward domestic capital dominance in Indian real estate funding.</p>
+      <div class="date">July 21, 2026</div>
     </div>
 
     <div class="card">
-      <span class="source-badge">Business Standard</span>
-      <span class="date">08 Jul 2026</span>
-      <h3><a href="https://www.business-standard.com/finance/personal-finance/multi-city-deals-drive-india-s-realty-investments-to-post-pandemic-high-126070800504_1.html" target="_blank" rel="noopener">Multi-City Deals Drive India's Realty Investments to Post-Pandemic High</a></h3>
-      <p class="summary">Multi-city real estate transactions have driven India's realty investment volumes to their highest level since before the Covid-19 pandemic. The trend reflects institutional investors broadening portfolios beyond single-city deals across major Indian markets.</p>
-      <a class="read-more" href="https://www.business-standard.com/finance/personal-finance/multi-city-deals-drive-india-s-realty-investments-to-post-pandemic-high-126070800504_1.html" target="_blank" rel="noopener">Read full story →</a>
+      <span class="badge">Business Standard</span>
+      <h3><a href="https://www.business-standard.com/finance/personal-finance/multi-city-deals-drive-india-s-realty-investments-to-post-pandemic-high-126070800504_1.html" target="_blank" rel="noopener">Multi-city deals drive India's realty investments to post-pandemic high</a></h3>
+      <p class="summary">Multi-city real estate transactions pushed India's institutional realty investments to their highest level since the pandemic. Deal activity spanned commercial, residential and warehousing assets across major metros.</p>
+      <div class="date">July 8, 2026</div>
     </div>
 
     <div class="card">
-      <span class="source-badge">Business Standard</span>
-      <span class="date">03 Jul 2026</span>
-      <h3><a href="https://www.business-standard.com/amp/finance/personal-finance/indian-investors-pump-record-2-6-bn-into-realty-account-for-57-of-flows-126070300486_1.html" target="_blank" rel="noopener">Indian Investors Pump Record $2.6 Bn into Realty, Account for 57% of Flows</a></h3>
-      <p class="summary">Domestic investors poured a record $2.6 billion into Indian real estate during January-June 2026, accounting for 57 per cent of total institutional investment flows into the sector. Domestic capital deployment rose 80 per cent year-on-year over the same period.</p>
-      <a class="read-more" href="https://www.business-standard.com/amp/finance/personal-finance/indian-investors-pump-record-2-6-bn-into-realty-account-for-57-of-flows-126070300486_1.html" target="_blank" rel="noopener">Read full story →</a>
+      <span class="badge">Business Standard</span>
+      <h3><a href="https://www.business-standard.com/companies/news/m3m-group-to-invest-10-000-crore-in-construction-land-acquisition-in-fy27-126070101408_1.html" target="_blank" rel="noopener">M3M Group to invest ₹10,000 crore in construction, land acquisition in FY27</a></h3>
+      <p class="summary">M3M Group plans to invest around ₹10,000 crore in FY27, split between ₹7,200 crore for construction and ₹2,500 crore for land acquisition. The investment reflects continued developer commitment to expanding residential and commercial land banks.</p>
+      <div class="date">July 1, 2026</div>
     </div>
   </section>
 
-  <!-- ROADS & INFRASTRUCTURE -->
-  <section id="roads" class="tab-panel">
-    <h2 class="panel-heading">Roads &amp; Infrastructure</h2>
+  <section class="tab-panel" id="roads">
+    <h2 class="section-title">Roads &amp; Infrastructure</h2>
 
     <div class="card">
-      <span class="source-badge">Construction World</span>
-      <span class="date">23 Jul 2026</span>
-      <h3><a href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/rajnath-singh-and-nitin-gadkari-inaugurate-lucknow-kanpur-expressway/94906" target="_blank" rel="noopener">Rajnath Singh and Nitin Gadkari Inaugurate Lucknow Kanpur Expressway</a></h3>
-      <p class="summary">The Centre inaugurated the 63-km, six-lane Lucknow-Kanpur Expressway, built at an estimated cost of around Rs 47 billion, cutting travel time between the two cities from nearly three hours to 40-45 minutes. Defence Minister Rajnath Singh, Union Minister Nitin Gadkari and UP CM Yogi Adityanath also inaugurated additional National Highway projects worth over Rs 48.5 billion at the same event in Unnao.</p>
-      <a class="read-more" href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/rajnath-singh-and-nitin-gadkari-inaugurate-lucknow-kanpur-expressway/94906" target="_blank" rel="noopener">Read full story →</a>
-    </div>
-
-    <div class="card">
-      <span class="source-badge">Construction World</span>
-      <span class="date">23 Jul 2026</span>
+      <span class="badge">Construction World</span>
       <h3><a href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/modi-to-dedicate-delhi-amritsar-katra-expressway-today/94930" target="_blank" rel="noopener">Modi To Dedicate Delhi-Amritsar-Katra Expressway Today</a></h3>
-      <p class="summary">Prime Minister Narendra Modi dedicated the 157.92-km, four-lane Delhi-Amritsar-Katra Expressway (Packages 1-5) and inaugurated the 30.9-km Package 6, cutting Delhi-Katra travel time from about 14 hours to nearly six hours. He also dedicated National Highway projects worth over Rs 124.7 billion in Haryana, including the Ambala-Kala Amb and Jind-Gohana highways.</p>
-      <a class="read-more" href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/modi-to-dedicate-delhi-amritsar-katra-expressway-today/94930" target="_blank" rel="noopener">Read full story →</a>
+      <p class="summary">The Prime Minister dedicated National Highway projects worth over Rs 124.7 billion in Haryana, including the 33.81 km Ambala-Kala Amb Highway and the 40.60 km Jind-Gohana Greenfield Highway. The dedications form part of the broader Delhi-Amritsar-Katra Expressway corridor rollout.</p>
+      <div class="date">July 2026</div>
     </div>
 
     <div class="card">
-      <span class="source-badge">Construction World</span>
-      <span class="date">15 Jul 2026</span>
+      <span class="badge">Construction World</span>
+      <h3><a href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/rajnath-singh-and-nitin-gadkari-inaugurate-lucknow-kanpur-expressway/94906" target="_blank" rel="noopener">Rajnath Singh and Nitin Gadkari Inaugurate Lucknow Kanpur Expressway</a></h3>
+      <p class="summary">The 63-km, six-lane access-controlled Lucknow-Kanpur Expressway was inaugurated at an estimated cost of around Rs 47 billion. The corridor runs parallel to the existing highway, offering a faster alternative route for commuters and freight.</p>
+      <div class="date">July 2026</div>
+    </div>
+
+    <div class="card">
+      <span class="badge">Construction World</span>
+      <h3><a href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/pnc-infratech-signs-concession-deals-for-two-ham-highways/94916" target="_blank" rel="noopener">PNC Infratech Signs Concession Deals For Two HAM Highways</a></h3>
+      <p class="summary">PNC Infratech executed concession agreements with NHAI on July 16, 2026 for two Hybrid Annuity Mode highway projects with an aggregate bid cost of Rs 34,830 million. The projects form part of the NH-927 corridor in Uttar Pradesh under the NH(O) Scheme.</p>
+      <div class="date">July 16, 2026</div>
+    </div>
+
+    <div class="card">
+      <span class="badge">Construction World</span>
       <h3><a href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/ceigall-india-receives-appointed-dates-for-three-ham-highway-projects/94320" target="_blank" rel="noopener">Ceigall India Receives Appointed Dates For Three HAM Highway Projects</a></h3>
-      <p class="summary">Ceigall India Ltd received appointed dates of 6 July 2026 for three Hybrid Annuity Mode highway projects worth a combined Rs 40,500 million, covering two Varanasi-Ranchi-Kolkata greenfield packages in Jharkhand and the Indore-Ujjain greenfield highway in Madhya Pradesh. The company reported an order book of Rs 113,320 million and is targeting fresh order inflows of Rs 60,000 million in FY27.</p>
-      <a class="read-more" href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/ceigall-india-receives-appointed-dates-for-three-ham-highway-projects/94320" target="_blank" rel="noopener">Read full story →</a>
+      <p class="summary">Ceigall India received appointed dates of July 6, 2026 for three Hybrid Annuity Mode highway projects worth a combined Rs 40,500 million. The projects include two Varanasi-Ranchi-Kolkata Greenfield Highway packages and the Indore-Ujjain Greenfield Highway in Madhya Pradesh.</p>
+      <div class="date">July 6, 2026</div>
     </div>
 
     <div class="card">
-      <span class="source-badge">Construction World</span>
-      <span class="date">10 Jul 2026</span>
-      <h3><a href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/uttar-pradesh-unveils-infrastructure-led-growth-roadmap-at-rahsta/94129" target="_blank" rel="noopener">Uttar Pradesh Unveils Infrastructure-Led Growth Roadmap at RAHSTA</a></h3>
-      <p class="summary">At the RAHSTA Expo, Uttar Pradesh officials outlined plans for 22 expressways in various stages of development, five international airports and an 8,000-acre industrial land pipeline to support the state's manufacturing growth. NHAI separately outlined priorities for 2026-27, including 4,000 km of project awards and 5,000 km of highway construction.</p>
-      <a class="read-more" href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/uttar-pradesh-unveils-infrastructure-led-growth-roadmap-at-rahsta/94129" target="_blank" rel="noopener">Read full story →</a>
-    </div>
-
-    <div class="card">
-      <span class="source-badge">Construction World</span>
-      <span class="date">07 Jul 2026</span>
-      <h3><a href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/centre-reviews-over-7700-km-of-national-highway-projects/93980" target="_blank" rel="noopener">Centre Reviews Over 7,700 km of National Highway Projects</a></h3>
-      <p class="summary">Union Minister Nitin Gadkari reviewed National Highway projects spanning 4,931 km in Telangana, 2,035 km in Jammu and Kashmir and 804 km in Ladakh, assessing contractual compliance, timelines and maintenance priorities. The review also examined monsoon preparedness, including drainage management and slope stabilisation across the project stretches.</p>
-      <a class="read-more" href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/centre-reviews-over-7700-km-of-national-highway-projects/93980" target="_blank" rel="noopener">Read full story →</a>
+      <span class="badge">Construction World</span>
+      <h3><a href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/centre-reviews-over-7700-km-of-national-highway-projects/93796" target="_blank" rel="noopener">Centre Reviews Over 7,700 km Of National Highway Projects</a></h3>
+      <p class="summary">The Centre conducted a review of national highway projects spanning more than 7,700 km across the country. The review assessed construction progress and timelines ahead of the monsoon season.</p>
+      <div class="date">July 2026</div>
     </div>
   </section>
 
-  <!-- GOVT SCHEMES & POLICIES -->
-  <section id="policy" class="tab-panel">
-    <h2 class="panel-heading">Govt Schemes &amp; Policies</h2>
+  <section class="tab-panel" id="govt">
+    <h2 class="section-title">Govt Schemes &amp; Policies</h2>
 
     <div class="card">
-      <span class="source-badge">Business Standard</span>
-      <span class="date">24 Jul 2026</span>
-      <h3><a href="https://www.business-standard.com/finance/personal-finance/dda-launches-1-200-flats-from-rs-33-lakh-at-25-discount-who-can-apply-126072400511_1.html" target="_blank" rel="noopener">DDA Launches 1,200+ Flats From Rs 33 Lakh at 25% Discount: Who Can Apply</a></h3>
-      <p class="summary">The Delhi Development Authority launched the DDA Karmajeevi Awaas Yojana 2026, offering a 25 per cent discount on more than 1,200 ready-to-move freehold flats in Narela, starting at Rs 33.4 lakh for 1 BHK units. Registration opened 24 July, with flat booking on a first-come-first-serve basis beginning 15 August via the DDA Awaas Portal.</p>
-      <a class="read-more" href="https://www.business-standard.com/finance/personal-finance/dda-launches-1-200-flats-from-rs-33-lakh-at-25-discount-who-can-apply-126072400511_1.html" target="_blank" rel="noopener">Read full story →</a>
+      <span class="badge">Business Standard</span>
+      <h3><a href="https://www.business-standard.com/amp/finance/personal-finance/dda-launches-1-200-flats-from-rs-33-lakh-at-25-discount-who-can-apply-126072400511_1.html" target="_blank" rel="noopener">DDA launches 1,200+ flats from Rs 33 lakh at 25% discount: Who can apply</a></h3>
+      <p class="summary">The Delhi Development Authority launched its Karmajeevi Awaas Yojana 2026, offering more than 1,200 ready-to-move flats in Narela at a 25% discount, starting from Rs 33 lakh. The scheme is aimed primarily at serving and retired government employees as well as working professionals.</p>
+      <div class="date">July 24, 2026</div>
     </div>
 
     <div class="card">
-      <span class="source-badge">PIB</span>
-      <span class="date">13 Mar 2026</span>
+      <span class="badge">Zeebiz</span>
+      <h3><a href="https://www.zeebiz.com/real-estate/news-dda-housing-scheme-2026-registration-741-two-bhk-flats-karkardooma-east-delhi-387248" target="_blank" rel="noopener">Planning to apply for DDA Housing Scheme 2026? Check registration date, fees and flat details here</a></h3>
+      <p class="summary">DDA's "Towering Heights at East Delhi Hub, Karkardooma" scheme offers 741 two-BHK flats on a First Come First Serve basis. The brochure detailing registration dates, fees and flat specifications was made available on the DDA Awaas Portal.</p>
+      <div class="date">2026</div>
+    </div>
+
+    <div class="card">
+      <span class="badge">PIB</span>
       <h3><a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026313823001.pdf" target="_blank" rel="noopener">SWAMIH: A Policy Lifeline for India's Housing Sector</a></h3>
-      <p class="summary">A PIB backgrounder detailed the SWAMIH Fund's role in supporting the completion of stalled and financially stressed residential housing projects across India. The fund continues to be positioned by the government as a key mechanism for reviving stuck housing supply and protecting homebuyers nationally.</p>
-      <a class="read-more" href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026313823001.pdf" target="_blank" rel="noopener">Read full story →</a>
+      <p class="summary">The SWAMIH Fund uses structured debt financing and professional fund management to complete stalled housing projects and restore homebuyer confidence. The government continues to strengthen the initiative as SWAMIH Fund 2 is rolled out to support affordable and mid-income housing.</p>
+      <div class="date">March 13, 2026</div>
     </div>
 
     <div class="card">
-      <span class="source-badge">PIB</span>
-      <span class="date">11 Dec 2025</span>
-      <h3><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202527&reg=3&lang=2" target="_blank" rel="noopener">Initiatives to Enhance Urban Housing and Development</a></h3>
-      <p class="summary">The Ministry of Housing and Urban Affairs told the Lok Sabha that 122.06 lakh houses have been sanctioned under PMAY-U, including 10.43 lakh under PMAY-U 2.0, with 96.02 lakh completed and delivered as of 24 November 2025. States and UTs have been mandated to formulate Affordable Housing Policies under PMAY-U 2.0, including nominal stamp duty for homes up to 60 sqm.</p>
-      <a class="read-more" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202527&reg=3&lang=2" target="_blank" rel="noopener">Read full story →</a>
+      <span class="badge">Zeebiz</span>
+      <h3><a href="https://www.zeebiz.com/india/news-modi-governments-flagship-housing-scheme-pradhan-mantri-awas-yojana-urban-extended-details-193802" target="_blank" rel="noopener">Modi government's flagship housing scheme Pradhan Mantri Awas Yojana-Urban extended - details</a></h3>
+      <p class="summary">Under PMAY-U 2.0, states and union territories have been mandated to formulate Affordable Housing Policies incorporating specified reforms. The scheme continues to provide a Credit-Linked Subsidy Scheme offering direct interest subsidies to first-time homebuyers.</p>
+      <div class="date">2026</div>
     </div>
 
     <div class="card">
-      <span class="source-badge">Zeebiz</span>
-      <span class="date">Jan 2026</span>
-      <h3><a href="https://www.zeebiz.com/real-estate/news-dda-housing-scheme-2026-registration-741-two-bhk-flats-karkardooma-east-delhi-387248" target="_blank" rel="noopener">Planning to Apply for DDA Housing Scheme 2026? Check Registration Date, Fees and Flat Details</a></h3>
-      <p class="summary">The Delhi Development Authority opened its "DDA Towering Heights at East Delhi Hub" scheme, offering 741 two-BHK flats at Karkardooma on a first-come-first-serve basis. Registration began 8 January 2026 via the DDA Awaas Portal, with flat booking starting 23 January.</p>
-      <a class="read-more" href="https://www.zeebiz.com/real-estate/news-dda-housing-scheme-2026-registration-741-two-bhk-flats-karkardooma-east-delhi-387248" target="_blank" rel="noopener">Read full story →</a>
-    </div>
-
-    <div class="card">
-      <span class="source-badge">Zeebiz</span>
-      <span class="date">2026</span>
-      <h3><a href="https://www.zeebiz.com/real-estate/news-budget-2026-real-estate-affordable-housing-tax-relief-infrastructure-push-387881" target="_blank" rel="noopener">Budget 2026: Real Estate Industry Seeks Policy Support to Revive Affordable Housing</a></h3>
-      <p class="summary">ANAROCK Research called on Union Budget 2026 to address a structural decline in affordable housing, whose share of new residential supply fell from 38 per cent in 2019 to 18 per cent in 2025. The report recommended reviving the Section 80-IBA tax holiday and raising affordable housing price caps to Rs 85 lakh in Mumbai/MMR and Rs 75 lakh in other major metros.</p>
-      <a class="read-more" href="https://www.zeebiz.com/real-estate/news-budget-2026-real-estate-affordable-housing-tax-relief-infrastructure-push-387881" target="_blank" rel="noopener">Read full story →</a>
+      <span class="badge">Zeebiz</span>
+      <h3><a href="https://www.zeebiz.com/real-estate/news-budget-2026-real-estate-affordable-housing-tax-relief-infrastructure-push-387881" target="_blank" rel="noopener">Budget 2026: Real estate industry seeks policy support to revive affordable housing</a></h3>
+      <p class="summary">Ahead of Budget 2026, the real estate industry called for policy support including tax relief to revive the affordable housing segment. Industry stakeholders also sought infrastructure status and streamlined approval processes.</p>
+      <div class="date">2026</div>
     </div>
   </section>
 
-  <!-- ECONOMIC ZONES & SEZs -->
-  <section id="sez" class="tab-panel">
-    <h2 class="panel-heading">Economic Zones &amp; SEZs</h2>
+  <section class="tab-panel" id="sez">
+    <h2 class="section-title">Economic Zones &amp; SEZs</h2>
 
     <div class="card">
-      <span class="source-badge">Business Standard</span>
-      <span class="date">19 Jul 2026</span>
-      <h3><a href="https://www.business-standard.com/economy/news/panel-on-sez-policy-reforms-to-soon-submit-its-report-to-commerce-ministry-126071900302_1.html" target="_blank" rel="noopener">Panel on SEZ Policy Reforms to Soon Submit Its Report to Commerce Ministry</a></h3>
-      <p class="summary">A 17-member committee tasked with recommending larger reforms to India's Special Economic Zone policy will soon submit its report to the commerce ministry. The report is expected to include suggestions to revamp SEZs to boost domestic manufacturing, expand exports and cut imports.</p>
-      <a class="read-more" href="https://www.business-standard.com/economy/news/panel-on-sez-policy-reforms-to-soon-submit-its-report-to-commerce-ministry-126071900302_1.html" target="_blank" rel="noopener">Read full story →</a>
-    </div>
-
-    <div class="card">
-      <span class="source-badge">Business Standard</span>
-      <span class="date">17 Jul 2026</span>
-      <h3><a href="https://www.business-standard.com/industry/news/concessional-duty-sez-sales-may-hurt-msmes-distort-competition-report-126071701356_1.html" target="_blank" rel="noopener">Concessional-Duty SEZ Sales May Hurt MSMEs, Distort Competition: Report</a></h3>
-      <p class="summary">A think tank report warned that the government's move to allow concessional-duty sales from SEZ units into the domestic market could hurt micro, small and medium enterprises and distort competition. The concern relates to a Budget 2026-27 provision permitting eligible SEZ manufacturing units to sell a portion of output in the domestic tariff area at reduced customs duty.</p>
-      <a class="read-more" href="https://www.business-standard.com/industry/news/concessional-duty-sez-sales-may-hurt-msmes-distort-competition-report-126071701356_1.html" target="_blank" rel="noopener">Read full story →</a>
-    </div>
-
-    <div class="card">
-      <span class="source-badge">Business Standard</span>
-      <span class="date">06 Jul 2026</span>
-      <h3><a href="https://www.business-standard.com/industry/news/india-sez-regime-biggest-overhaul-2005-exports-manufacturing-126070600353_1.html" target="_blank" rel="noopener">Why India's SEZ Regime Is Headed for Its Biggest Overhaul Since 2005</a></h3>
-      <p class="summary">India is preparing its most extensive SEZ policy overhaul since the SEZ Act took effect in 2005, aiming to align zones with Make in India, PLI schemes and industrial corridors. Future SEZs are expected to function as manufacturing-led growth engines integrated with global value chains rather than standalone export enclaves.</p>
-      <a class="read-more" href="https://www.business-standard.com/industry/news/india-sez-regime-biggest-overhaul-2005-exports-manufacturing-126070600353_1.html" target="_blank" rel="noopener">Read full story →</a>
-    </div>
-
-    <div class="card">
-      <span class="source-badge">Construction World</span>
-      <span class="date">02 Jun 2026</span>
+      <span class="badge">Construction World</span>
       <h3><a href="https://www.constructionworld.in/policy-updates-and-economic-news/government-notifies-two-sezs-in-puducherry/92614" target="_blank" rel="noopener">Government Notifies Two SEZs in Puducherry</a></h3>
-      <p class="summary">The government notified two new SEZs in Puducherry following Board of Approval clearance on 27 February 2026: an IT/ITES zone at Thattanchavady developed by Oulgaret Municipality — the first SEZ in India developed by an urban local body — and a multi-sector zone at Karasur. Combined proposed investment across the two zones totals Rs 19,750 million with proposed employment of 8,500 people.</p>
-      <a class="read-more" href="https://www.constructionworld.in/policy-updates-and-economic-news/government-notifies-two-sezs-in-puducherry/92614" target="_blank" rel="noopener">Read full story →</a>
+      <p class="summary">The government notified two new Special Economic Zones in Puducherry following approval by the SEZ Board of Approval on February 27, 2026. One of the zones is an IT/ITeS SEZ to be developed by the Oulgaret Municipality, marking the first SEZ in India developed by an urban local body.</p>
+      <div class="date">February 27, 2026</div>
     </div>
 
     <div class="card">
-      <span class="source-badge">PIB</span>
-      <span class="date">28 Mar 2026</span>
+      <span class="badge">PIB</span>
       <h3><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246386&reg=48&lang=2" target="_blank" rel="noopener">Union Budget 2026–27: Strengthening SEZs for Global Competitiveness &amp; Growth</a></h3>
-      <p class="summary">A PIB backgrounder detailed Budget 2026-27's SEZ measures, including a one-time provision allowing eligible SEZ manufacturing units to sell a prescribed proportion of output in the domestic tariff area at concessional duty. As of December 2025, India's 368 notified SEZs employed over 31.73 lakh people with total investment of Rs 7.86 lakh crore, while exports rose 32.02 per cent year-on-year.</p>
-      <a class="read-more" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246386&reg=48&lang=2" target="_blank" rel="noopener">Read full story →</a>
+      <p class="summary">The Union Budget 2026-27 outlined measures to strengthen Special Economic Zones for global competitiveness, including allocation of ₹3,000 crore to the National Industrial Corridor Development and Implementation Trust. The budget also announced an Integrated East Coast Industrial Corridor anchored at Durgapur.</p>
+      <div class="date">2026</div>
+    </div>
+
+    <div class="card">
+      <span class="badge">PIB</span>
+      <h3><a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026226805701.pdf" target="_blank" rel="noopener">Travelling Across the Industrial Corridors of India</a></h3>
+      <p class="summary">The National Industrial Corridor Development Programme is building a network of modern industrial corridors with future-ready manufacturing hubs and multimodal connectivity. The document details progress across corridor nodes under development nationwide.</p>
+      <div class="date">February 26, 2026</div>
     </div>
   </section>
 
-  <!-- ARCHIVE -->
-  <section id="archive" class="tab-panel">
-    <h2 class="panel-heading">Archive</h2>
+  <section class="tab-panel" id="archive">
+    <h2 class="section-title">Archive</h2>
     <div class="archive-msg">
       Archive builds automatically after each scheduled refresh. Complete GitHub Pages setup to browse past editions.
     </div>
   </section>
 
   <div class="refresh-wrap">
-    <button class="refresh-btn" onclick="sendPrompt('Refresh my TERRAIN newspaper news dashboard with the latest stories from credible sources and update the artifact')">Refresh Edition</button>
+    <button class="refresh" onclick="sendPrompt('Refresh my TERRAIN newspaper news dashboard with the latest stories from credible sources and update the artifact')">Refresh Dashboard</button>
   </div>
 
-  <div class="credibility-note">
-    <h4>Credibility &amp; Sources</h4>
-    Every story on TERRAIN is sourced exclusively from verified outlets: Business Standard (business-standard.com), JLL (jll.com), ANAROCK (anarock.com), Zee Business (zeebiz.com), Construction World (constructionworld.in), Infrastructure Today (infrastructuretoday.co.in), National Highways Authority of India (nhai.gov.in), and Press Information Bureau (pib.gov.in). No advertisements, sponsored content, or unverified sources are included.
+  <div class="credibility">
+    <strong>Credibility &amp; Sourcing</strong>
+    TERRAIN publishes only from verified, named sources. Real Estate &amp; Land: Business Standard, JLL, Anarock, Zeebiz. Roads &amp; Infrastructure: Construction World, Infrastructure Today, NHAI, PIB. Govt Schemes &amp; Policies: PIB, Business Standard, Zeebiz. Economic Zones &amp; SEZs: PIB, Business Standard, Zeebiz, Construction World. No sponsored content, no ads, no unverified aggregation.
   </div>
 
+  <footer>TERRAIN — India's Property, Infrastructure &amp; Investment Monitor. Morning Edition, July 30, 2026.</footer>
 </main>
 
-<footer>
-  TERRAIN — India's Property, Infrastructure &amp; Investment Monitor. Evening Edition, 27 July 2026.
-</footer>
-
 <script>
-  const tabButtons = document.querySelectorAll('.tab-btn');
+  const buttons = document.querySelectorAll('.tab-btn');
   const panels = document.querySelectorAll('.tab-panel');
-  tabButtons.forEach(btn => {
+  buttons.forEach(btn => {
     btn.addEventListener('click', () => {
-      tabButtons.forEach(b => b.classList.remove('active'));
+      buttons.forEach(b => b.classList.remove('active'));
       panels.forEach(p => p.classList.remove('active'));
       btn.classList.add('active');
       document.getElementById(btn.dataset.tab).classList.add('active');
