@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TERRAIN — India's Property, Infrastructure & Investment Monitor</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Arial, Helvetica, sans-serif; background:#f7f4ee; color:#1a1a1a; }
+  header.masthead { background:#111111; border-bottom:4px solid #b8962e; text-align:center; padding:28px 16px 20px; }
+  header.masthead h1 { font-family: Georgia, 'Times New Roman', serif; text-transform:uppercase; letter-spacing:6px; color:#ffffff; font-size:2.6rem; margin:0; }
+  header.masthead p.tagline { text-transform:uppercase; font-size:0.75rem; letter-spacing:2px; color:#b8962e; margin:10px 0 0; font-family:Arial, sans-serif; }
+  .meta-bar { background:#1e1e1e; color:#cfcfcf; font-size:0.8rem; padding:8px 20px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; }
+  .meta-bar span.gold { color:#b8962e; font-weight:bold; }
+  nav.tabs { position:sticky; top:0; z-index:10; background:#ffffff; display:flex; flex-wrap:wrap; border-bottom:1px solid #e5dfd4; }
+  nav.tabs button { flex:1; min-width:140px; padding:14px 8px; background:none; border:none; cursor:pointer; font-family:Arial, sans-serif; font-size:0.85rem; text-transform:uppercase; letter-spacing:1px; color:#333; border-bottom:3px solid transparent; }
+  nav.tabs button.active { border-bottom:3px solid #b8962e; color:#111; font-weight:bold; }
+  main { max-width:960px; margin:0 auto; padding:24px 16px 60px; }
+  .tab-panel { display:none; }
+  .tab-panel.active { display:block; }
+  h2.section-title { font-family:Georgia, serif; text-transform:uppercase; letter-spacing:2px; font-size:1.1rem; border-bottom:2px solid #111; padding-bottom:8px; margin-bottom:18px; }
+  .card { background:#ffffff; border:1px solid #e5dfd4; border-left:4px solid #b8962e; padding:16px 18px; margin-bottom:16px; transition: box-shadow 0.2s ease; }
+  .card:hover { box-shadow:0 3px 14px rgba(0,0,0,0.12); }
+  .card-head { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; flex-wrap:wrap; margin-bottom:6px; }
+  .badge { background:#111111; color:#ffffff; font-family:Arial, sans-serif; font-size:0.65rem; text-transform:uppercase; letter-spacing:1px; padding:4px 8px; white-space:nowrap; }
+  .card h3 { font-family:Georgia, serif; font-size:1.05rem; margin:6px 0 4px; line-height:1.35; }
+  .card h3 a { color:#111; text-decoration:none; }
+  .card h3 a:hover { text-decoration:underline; }
+  .card .date { font-size:0.75rem; color:#777; margin-bottom:8px; }
+  .card p.summary { font-size:0.92rem; line-height:1.5; margin:0; color:#333; }
+  .credibility { background:#eee9e0; border-left:4px solid #b8962e; padding:14px 18px; margin:30px 0; font-size:0.85rem; line-height:1.6; }
+  .credibility strong { display:block; margin-bottom:6px; font-family:Georgia, serif; text-transform:uppercase; letter-spacing:1px; font-size:0.8rem; }
+  .refresh-btn { display:block; margin:0 auto 30px; background:#111111; color:#fff; text-transform:uppercase; letter-spacing:1px; font-family:Arial, sans-serif; font-size:0.8rem; padding:12px 26px; border:none; cursor:pointer; }
+  .refresh-btn:hover { background:#b8962e; }
+  .archive-msg { text-align:center; color:#555; padding:60px 20px; font-size:0.95rem; }
+  footer { text-align:center; font-size:0.75rem; color:#999; padding:20px; }
+</style>
+</head>
+<body>
+<div style="background:#b8962e;color:#ffffff;text-align:center;padding:10px;font-family:Arial, sans-serif;font-size:0.85rem;letter-spacing:1px;text-transform:uppercase;">MORNING EDITION — September 6, 2026 | <a href="index.html" style="color:#ffffff;text-decoration:underline;">View Latest Edition &rarr;</a></div>
+
+<header class="masthead">
+  <h1>Terrain</h1>
+  <p class="tagline">India's Property &bull; Infrastructure &bull; Investment Monitor — Verified Sources Only &bull; No Ads</p>
+</header>
+
+<div class="meta-bar">
+  <span>Sunday, September 6, 2026</span>
+  <span class="gold">Last updated: September 6, 2026 — Morning Edition</span>
+  <span>20 stories</span>
+</div>
+
+<nav class="tabs">
+  <button class="tab-btn active" data-tab="realestate">Real Estate &amp; Land</button>
+  <button class="tab-btn" data-tab="roads">Roads &amp; Infrastructure</button>
+  <button class="tab-btn" data-tab="schemes">Govt Schemes &amp; Policies</button>
+  <button class="tab-btn" data-tab="sez">Economic Zones &amp; SEZs</button>
+  <button class="tab-btn" data-tab="archive">Archive</button>
+</nav>
+
+<main>
+
+  <button class="refresh-btn" onclick="sendPrompt('Refresh my TERRAIN newspaper news dashboard with the latest stories from credible sources and update the artifact')">Refresh Edition</button>
+
+  <section id="realestate" class="tab-panel active">
+    <h2 class="section-title">Real Estate &amp; Land</h2>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">Business Standard</span></div>
+      <h3><a href="https://www.business-standard.com/amp/markets/capital-market-news/indian-real-estate-offers-strong-growth-prospects-has-potential-to-scale-beyond-5-8-trillion-by-2047-126050701308_1.html" target="_blank" rel="noopener">Indian Real Estate Offers Strong Growth Prospects, Has Potential to Scale Beyond $5.8 Trillion by 2047</a></h3>
+      <div class="date">May 7, 2026</div>
+      <p class="summary">A capital markets report projects India's real estate sector could scale beyond $5.8 trillion by 2047 on the back of sustained institutional and retail investment. The outlook cites structural demand drivers including urbanisation and rising incomes.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">JLL</span></div>
+      <h3><a href="https://www.jll.com/en-in/newsroom/india-real-estate-investment-up-37-to-usd-17-bn-in-q1-2026" target="_blank" rel="noopener">India Real Estate Investment Up 37% to USD 1.7 Bn in Q1 2026</a></h3>
+      <div class="date">Q1 2026</div>
+      <p class="summary">Institutional investment into Indian real estate rose 37% year-on-year to USD 1.7 billion in the first quarter of 2026, per JLL research. Office, warehousing and data centre assets drew the bulk of inflows.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">Business Standard</span></div>
+      <h3><a href="https://www.business-standard.com/finance/personal-finance/30-7-billion-surge-india-real-estate-sees-record-inflows-up-88-in-2-yrs-126050500797_1.html" target="_blank" rel="noopener">$30.7 Billion Surge: India Real Estate Sees Record Inflows, Up 88% in 2 Yrs</a></h3>
+      <div class="date">May 5, 2026</div>
+      <p class="summary">Cumulative capital inflows into Indian real estate reached $30.7 billion, an 88% jump over a two-year period. The report attributes the surge to REIT expansion and rising foreign institutional participation.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">Zeebiz</span></div>
+      <h3><a href="https://www.zeebiz.com/real-estate/news-india-property-prices-2026-noida-gurugram-lead-price-growth-bengaluru-hyderabad-see-100-bps-rental-yield-rise-399893" target="_blank" rel="noopener">India Property Prices 2026: Noida, Gurugram Lead Price Growth; Bengaluru, Hyderabad See 100 bps Rental Yield Rise</a></h3>
+      <div class="date">2026</div>
+      <p class="summary">Noida and Gurugram recorded the sharpest capital appreciation among major Indian cities between 2019 and Q2 2026. Bengaluru and Hyderabad meanwhile posted a 100-basis-point improvement in rental yields over the same window.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">JLL</span></div>
+      <h3><a href="https://www.jll.com/en-in/newsroom/developers-secure-3093-acres-for-inr-92200-cr-investment" target="_blank" rel="noopener">Developers Secure 3,093 Acres for INR 92,200+ Cr Investment</a></h3>
+      <div class="date">2026</div>
+      <p class="summary">Developers acquired 3,093 acres across 149 land transactions valued at over INR 92,200 crore, reflecting continued confidence in greenfield residential and commercial development. The activity marks a sustained rise in land-banking activity nationwide.</p>
+    </div>
+  </section>
+
+  <section id="roads" class="tab-panel">
+    <h2 class="section-title">Roads &amp; Infrastructure</h2>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">ConstructionWorld</span></div>
+      <h3><a href="https://www.constructionworld.in/policy-updates-and-economic-news/top-10-mega-infrastructure-projects-in-india--2026-/92182" target="_blank" rel="noopener">Top 10 Mega Infrastructure Projects in India (2026)</a></h3>
+      <div class="date">2026</div>
+      <p class="summary">A roundup of India's ten largest ongoing infrastructure projects for 2026 spans expressways, ports and freight corridors. The Delhi–Mumbai Expressway and Amritsar–Jamnagar corridor feature among the flagship entries.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">ConstructionWorld</span></div>
+      <h3><a href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/348-nh-projects-under-way;-most-to-finish-by-fy27-gadkari/83056" target="_blank" rel="noopener">348 NH Projects Under Way; Most to Finish by FY27: Gadkari</a></h3>
+      <div class="date">2026</div>
+      <p class="summary">Union Minister Nitin Gadkari confirmed 348 national highway projects are currently under construction, with the majority slated for completion by FY27. The update reinforces the ministry's push to expand the four-lane-and-above network.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">ConstructionWorld</span></div>
+      <h3><a href="https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/bihar-set-for-first-six-lane-nh-new-expressways/84206" target="_blank" rel="noopener">Bihar Set for First Six-Lane NH, New Expressways</a></h3>
+      <div class="date">2026</div>
+      <p class="summary">Bihar is set to get its first six-lane national highway alongside several new expressway corridors. The projects aim to improve freight and passenger connectivity across the state.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">PIB</span></div>
+      <h3><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2270740&reg=3&lang=1" target="_blank" rel="noopener">Infrastructure at the Core of India's Development</a></h3>
+      <div class="date">2026</div>
+      <p class="summary">A government release outlines infrastructure as a central pillar of India's development strategy, citing highway expansion from 91,287 km in FY14 to 1,46,572 km by March 2026. Four-lane-and-above highways have grown from 18,371 km to 45,516 km over the same period.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">PIB</span></div>
+      <h3><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2209837&reg=3&lang=2" target="_blank" rel="noopener">Year End Review 2025 — Ministry of Road Transport &amp; Highways</a></h3>
+      <div class="date">2025-26</div>
+      <p class="summary">The ministry's year-end review details a PPP project pipeline of 13,400 km at an estimated cost of ₹8.3 lakh crore, to be developed over the next three years. It also recaps key highway completions and policy initiatives from 2025.</p>
+    </div>
+  </section>
+
+  <section id="schemes" class="tab-panel">
+    <h2 class="section-title">Govt Schemes &amp; Policies</h2>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">Zeebiz</span></div>
+      <h3><a href="https://www.zeebiz.com/real-estate/news-dda-housing-scheme-2026-registration-741-two-bhk-flats-karkardooma-east-delhi-387248" target="_blank" rel="noopener">Planning to Apply for DDA Housing Scheme 2026? Check Registration Date, Fees and Flat Details Here</a></h3>
+      <div class="date">2026</div>
+      <p class="summary">The DDA Housing Scheme 2026 offers 741 two-BHK flats at Karkardooma, East Delhi, on a first-come-first-serve basis, with 107 units reserved for bulk allotment to government institutions. Registration opened via the DDA Awaas Portal in January 2026 and the scheme runs until March 31, 2026.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">PIB</span></div>
+      <h3><a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026313823001.pdf" target="_blank" rel="noopener">SWAMIH: A Policy Lifeline for India's Housing Sector</a></h3>
+      <div class="date">March 13, 2026</div>
+      <p class="summary">A government document details the SWAMIH fund's role in reviving stalled housing projects across India. The scheme continues to be positioned as a key policy lifeline for stressed residential developments.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">PIB</span></div>
+      <h3><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202527&reg=3&lang=2" target="_blank" rel="noopener">Initiatives to Enhance Urban Housing and Development</a></h3>
+      <div class="date">2026</div>
+      <p class="summary">The release outlines PMAY-U 2.0 progress, targeting construction of one crore additional houses for the urban poor and middle class over five years. States and UTs have been mandated to adopt Affordable Housing Policy reforms, including reduced stamp duty on PMAY-U 2.0 units.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">Zeebiz</span></div>
+      <h3><a href="https://www.zeebiz.com/real-estate/news-budget-2026-real-estate-affordable-housing-tax-relief-infrastructure-push-387881" target="_blank" rel="noopener">Budget 2026: Real Estate Industry Seeks Policy Support to Revive Affordable Housing</a></h3>
+      <div class="date">2026</div>
+      <p class="summary">Ahead of the Union Budget, real estate industry bodies called for tax relief and policy support to revive the affordable housing segment. Developers highlighted rising input costs as a key pressure point.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">Business Standard</span></div>
+      <h3><a href="https://www.business-standard.com/budget/news/realty-set-to-get-indirect-push-from-budget-announcements-126020201218_1.html" target="_blank" rel="noopener">Budget 2026 Announcements Expected to Give Indirect Boost to Realty Sector</a></h3>
+      <div class="date">Feb 2, 2026</div>
+      <p class="summary">Analysts expect Union Budget 2026 announcements on infrastructure and taxation to indirectly benefit the realty sector. The piece notes that no direct sector-specific sops were announced, but broader spending is seen as supportive.</p>
+    </div>
+  </section>
+
+  <section id="sez" class="tab-panel">
+    <h2 class="section-title">Economic Zones &amp; SEZs</h2>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">ConstructionWorld</span></div>
+      <h3><a href="https://www.constructionworld.in/policy-updates-and-economic-news/government-notifies-two-sezs-in-puducherry/92614" target="_blank" rel="noopener">Government Notifies Two SEZs in Puducherry</a></h3>
+      <div class="date">2026</div>
+      <p class="summary">The government has formally notified two new Special Economic Zones in the Union Territory of Puducherry, following approval by the SEZ Board of Approval at its 137th meeting on February 27, 2026. The zones are expected to attract fresh manufacturing and export-oriented investment.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">PIB</span></div>
+      <h3><a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2232996&reg=3&lang=2" target="_blank" rel="noopener">Travelling Across the Industrial Corridors of India</a></h3>
+      <div class="date">Feb 26, 2026</div>
+      <p class="summary">A government feature reviews progress across India's industrial corridor network, including the newly announced East Coast Industrial Corridor node at Durgapur. The National Industrial Corridor Development and Implementation Trust has been allocated ₹3,000 crore under Budget Estimates 2026-27.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">Business Standard</span></div>
+      <h3><a href="https://www.business-standard.com/companies/news/govt-notifies-sez-for-tata-semiconductor-manufacturing-at-dholera-126041500940_1.html" target="_blank" rel="noopener">Govt Notifies SEZ for Tata Semiconductor Manufacturing at Dholera</a></h3>
+      <div class="date">Apr 15, 2026</div>
+      <p class="summary">The government notified a Special Economic Zone for Tata Semiconductor Manufacturing Pvt Ltd at Dholera, Gujarat, covering electronic hardware, software and IT/ITeS operations. The company has proposed an investment of ₹91,000 crore for India's first chip fabrication unit at the site.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">PIB</span></div>
+      <h3><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246386&reg=48&lang=2" target="_blank" rel="noopener">Union Budget 2026–27: Strengthening SEZs for Global Competitiveness &amp; Growth</a></h3>
+      <div class="date">2026</div>
+      <p class="summary">The release details Budget 2026-27 measures aimed at strengthening India's SEZ framework for global competitiveness. As of February 2026, India has 368 notified SEZs with cumulative investment of ₹7.86 lakh crore and exports exceeding ₹11.70 lakh crore in 2025-26 (till December 2025).</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="badge">ConstructionWorld</span></div>
+      <h3><a href="https://www.constructionworld.in/policy-updates-and-economic-news/india-eases-sez-rules-for-chip--electronics-manufacturing/74838" target="_blank" rel="noopener">India Eases SEZ Rules for Chip, Electronics Manufacturing</a></h3>
+      <div class="date">2026</div>
+      <p class="summary">The government eased SEZ regulations to facilitate chip and electronics manufacturing investment. The move is aimed at easing compliance for semiconductor and electronics companies setting up within notified zones.</p>
+    </div>
+  </section>
+
+  <section id="archive" class="tab-panel">
+    <h2 class="section-title">Archive</h2>
+    <div class="archive-msg">Archive builds automatically after each scheduled refresh. Complete GitHub Pages setup to browse past editions.</div>
+  </section>
+
+  <div class="credibility">
+    <strong>Credibility &amp; Sources</strong>
+    All stories are sourced exclusively from verified outlets: Business Standard, JLL, Anarock, Zeebiz (Real Estate &amp; Land); ConstructionWorld, Infrastructure Today, NHAI, PIB (Roads &amp; Infrastructure); PIB, Business Standard, Zeebiz (Govt Schemes &amp; Policies); PIB, Business Standard, Zeebiz, ConstructionWorld (Economic Zones &amp; SEZs). No sponsored content, no ads, no unverified sources.
+  </div>
+
+</main>
+
+<footer>TERRAIN — India's Property, Infrastructure &amp; Investment Monitor. Morning Edition, September 6, 2026.</footer>
+
+<script>
+  var buttons = document.querySelectorAll('.tab-btn');
+  var panels = document.querySelectorAll('.tab-panel');
+  buttons.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      buttons.forEach(function(b){ b.classList.remove('active'); });
+      panels.forEach(function(p){ p.classList.remove('active'); });
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
